@@ -1,5 +1,7 @@
 # MMDB Forge
 
+_Русская версия: [README.ru.md](README.ru.md)_
+
 **MMDB Forge is a developer toolkit for inspecting, validating, diffing, and explaining custom MaxMind DB files.**
 
 <p>
